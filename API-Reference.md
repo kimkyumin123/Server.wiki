@@ -16,13 +16,7 @@
     * [User](#user)
     * [authResponse](#authresponse)
     * [loginResponse](#loginresponse)
-  * [Enums](#enums)
-    * [CacheControlScope](#cachecontrolscope)
-  * [Scalars](#scalars)
-    * [Boolean](#boolean)
-    * [Int](#int)
-    * [String](#string)
-    * [Upload](#upload)
+
 
 </details>
 
