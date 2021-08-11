@@ -38,22 +38,18 @@
 </thead>
 <tbody>
 <tr>
-<td colspan="2" valign="top"><strong>dummy</strong></td>
-<td valign="top"><a href="#string">String</a>!</td>
-<td></td>
-</tr>
-<tr>
 <td colspan="2" valign="top"><strong>seeProfile</strong></td>
 <td valign="top"><a href="#user">User</a></td>
-<td></td>
+<td>사용자 정보를 조회할 수 있는 Query입니다. Password를 제외하고 조회 가능합니다.</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">userName</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>사용자 ID를 통해 조회가 가능합니다.</td>
 </tr>
 </tbody>
 </table>
+
 
 ## Mutation
 <table>
@@ -69,160 +65,162 @@
 <tr>
 <td colspan="2" valign="top"><strong>authUserLogin</strong></td>
 <td valign="top"><a href="#loginresponse">loginResponse</a></td>
-<td></td>
+<td>Auth유저에 대한 로그인 Mutation입니다.<br>
+첫로그인 시도시 NotFound_User 에러코드 발생-> createAuthUser Mutation 진행 필요</td>
 </tr>
 <tr>
-<td colspan="2" align="right" valign="top">email</td>
+<td colspan="2" align="right" valign="top">token</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>각 플랫폼 별 토큰 값입니다. 유효성검사를 위해 필요합니다.</td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>authVaildation</strong></td>
-<td valign="top"><a href="#authresponse">authResponse</a></td>
-<td></td>
-</tr>
+<td colspan="2" align="right" valign="top">platform_type</td>
+<td valign="top"><a href="#string">String</a>!</td>
+<td>플랫폼을 구별하기 위한 값입니다.</td>
+</tr>    
 <tr>
 <td colspan="2" valign="top"><strong>createAuthUser</strong></td>
 <td valign="top"><a href="#mutationresponse">MutationResponse</a></td>
-<td></td>
+<td>Auth유저에 한해 첫로그인 시도시 필요 입력에 대한 Mutation입니다. </td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">nickName</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>닉네임</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">avatar</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>프로필사진</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">bio</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>자기소개</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">platformType</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>플랫폼 구분 값</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">email</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>이메일</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>createUser</strong></td>
 <td valign="top"><a href="#mutationresponse">MutationResponse</a></td>
-<td></td>
+<td>일반 유저생성에 대한 Mutation입니다.</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">bio</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>자기소개</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">userName</td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td valign="top"><a href="#string">String!</a></td>
+<td>ID</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">gender</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>성별</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">ageRange</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>나이대 Exam)10,20,30....</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">email</td>
-<td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td valign="top"><a href="#string">String!</a>!</td>
+<td>이메일->이메일 인증 필수</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">nickName</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>닉네임</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">avatar</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>프로필 사진</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">password</td>
-<td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td valign="top"><a href="#string">String!</a></td>
+<td>패스워드</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>deleteUser</strong></td>
 <td valign="top"><a href="#mutationresponse">MutationResponse</a></td>
-<td></td>
+<td>일반,Auth공통 Delete Mutation</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>editUser</strong></td>
 <td valign="top"><a href="#mutationresponse">MutationResponse</a></td>
-<td></td>
+<td>유저 수정 Mutation</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">nickName</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>닉네임</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">bio</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>자기소개</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">avatar</td>
 <td valign="top"><a href="#upload">Upload</a></td>
-<td></td>
+<td>프로필사진</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">password</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>패스워드(plainText)</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">gender</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>성별</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">ageRange</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>나이대</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>passwordCheck</strong></td>
 <td valign="top"><a href="#mutationresponse">MutationResponse</a></td>
-<td></td>
+<td>패스워드 유효성 검사에 대한 Mutation 입니다.</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">payload</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>사용자가 입력한 패스워드 값</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>userLogin</strong></td>
 <td valign="top"><a href="#loginresponse">loginResponse</a></td>
-<td></td>
+<td>일반 유저 로그인에 대한 Mutation 입니다.</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">userName</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>유저ID</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">password</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>패스워드</td>
 </tr>
 </tbody>
 </table>
+
 
 ## Objects
 
@@ -521,15 +519,16 @@
 <tr>
 <td colspan="2" valign="top"><strong>accessToken</strong></td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>액세스토큰</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>refreshToken</strong></td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>리프레쉬토큰</td>
 </tr>
 </tbody>
 </table>
+
 
 ### User
 
@@ -676,57 +675,18 @@
 <tr>
 <td colspan="2" valign="top"><strong>ok</strong></td>
 <td valign="top"><a href="#boolean">Boolean</a></td>
-<td></td>
+<td>요청 성공여부</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>error</strong></td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>에러코드</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>token</strong></td>
 <td valign="top"><a href="#token">Token</a></td>
-<td></td>
+<td>성공시 토큰 반환 값</td>
 </tr>
 </tbody>
 </table>
-
-## Enums
-
-### CacheControlScope
-
-<table>
-<thead>
-<th align="left">Value</th>
-<th align="left">Description</th>
-</thead>
-<tbody>
-<tr>
-<td valign="top"><strong>PUBLIC</strong></td>
-<td></td>
-</tr>
-<tr>
-<td valign="top"><strong>PRIVATE</strong></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-## Scalars
-
-### Boolean
-
-The `Boolean` scalar type represents `true` or `false`.
-
-### Int
-
-The `Int` scalar type represents non-fractional signed whole numeric values. Int can represent values between -(2^31) and 2^31 - 1.
-
-### String
-
-The `String` scalar type represents textual data, represented as UTF-8 character sequences. The String type is most often used by GraphQL to represent free-form human-readable text.
-
-### Upload
-
-The `Upload` scalar type represents a file upload.
 
