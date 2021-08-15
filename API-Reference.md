@@ -34,27 +34,27 @@
 <tr>
 <td colspan="2" valign="top"><strong>userCheck</strong></td>
 <td valign="top"><a href="#queryresponse">QueryResponse</a></td>
-<td></td>
+<td>Unique한 값에 대한 중복 검사를 진행하는 resolver 입니다. 체크가 필요한 Item을 요청하면 됩니다.</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">email</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>사용자 Email</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">nickName</td>
 <td valign="top"><a href="#string">String</a></td>
-<td></td>
+<td>사용자 NickName</td>
 </tr>
 <tr>
 <td colspan="2" valign="top"><strong>seeProfile</strong></td>
 <td valign="top"><a href="#user">User</a></td>
-<td></td>
+<td>유저에 대한 정보 조회가 필요할때 요청하는 resolver입니다. 조회 기준은 userName(ID)입니다.</td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">userName</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td></td>
+<td>조회 할 유저의 ID</td>
 </tr>
 </tbody>
 </table>
