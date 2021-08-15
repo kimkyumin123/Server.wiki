@@ -32,14 +32,29 @@
 </thead>
 <tbody>
 <tr>
+<td colspan="2" valign="top"><strong>userCheck</strong></td>
+<td valign="top"><a href="#queryresponse">QueryResponse</a></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2" align="right" valign="top">email</td>
+<td valign="top"><a href="#string">String</a></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2" align="right" valign="top">nickName</td>
+<td valign="top"><a href="#string">String</a></td>
+<td></td>
+</tr>
+<tr>
 <td colspan="2" valign="top"><strong>seeProfile</strong></td>
 <td valign="top"><a href="#user">User</a></td>
-<td>사용자 정보를 조회할 수 있는 Query입니다. Password를 제외하고 조회 가능합니다.</td>
+<td></td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top">userName</td>
 <td valign="top"><a href="#string">String</a>!</td>
-<td>사용자 ID를 통해 조회가 가능합니다.</td>
+<td></td>
 </tr>
 </tbody>
 </table>
